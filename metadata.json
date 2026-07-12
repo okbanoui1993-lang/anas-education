@@ -1,0 +1,6 @@
+{
+  "name": "منصة أنس التعليمية",
+  "description": "منصة ويب تعليمية متكاملة مخصصة لاستضافة ومشاركة ملفات الفروض والاختبارات والمذكرات وسلاسل التمارين لسنوات المتوسط، بالإضافة إلى قسم خاص بملفات الأستاذ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
